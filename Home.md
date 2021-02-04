@@ -1,7 +1,9 @@
 https://hackertarget.com/recon-ng-tutorial/
 
 test@ubuntu:~/$ git clone https://github.com/lanmaster53/recon-ng.git
+
 test@ubuntu:~/$ cd recon-ng
+
 test@ubuntu:~/recon-ng/$ pip install -r REQUIREMENTS
 
 test@ubuntu:~/recon-ng/$ ./recon-ng
